@@ -1,7 +1,7 @@
 {
   "name": "悠悠游戏·无需签名直接安装~",
   "sourceicon": "https://img.youyogame.com/res/images/ce/fc/cefc4b5f8c90b0130a575ee57930609a.png",
-  "message": "源内所有游戏无需证书二次签名，直接安装即可!\n\n手机系统设置 - 通用 - VPN与设备管理 - 企业级APP信任证书即可",
+  "message": "游戏无需证书签名，下载直接安装!\n\n安装成功后提示未信任解决方法:\n设置 - 通用 - VPN与设备管理 - 企业级APP",
   "payURL": "",
   "unlockURL": "",
   "website": "https://yyapp.youyogame.com/PromotionLanding?channelid=570283",
